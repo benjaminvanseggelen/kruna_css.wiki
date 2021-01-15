@@ -1,5 +1,3 @@
-# Grid System
-
 The grid system is similar to what is commonly seen in frameworks such as Bootstrap. However, Kruna.css uses the CSS grid instead of Flexbox. Keep this in mind for compatibility reasons.
 Every grid is divided in 12 columns. If a different number is needed, follow the `Installation for Development` steps.
 The gutter width for columns is 15 pixels by default.
