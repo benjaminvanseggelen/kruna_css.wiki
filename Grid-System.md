@@ -4,20 +4,22 @@ The gutter width for columns is 15 pixels by default.
 
 Like any modern framework, there are responsive breakpoints, dependent on the width of the device. These are as follows:
 
-| Category        | xs          | sm          | md          | lg          | xl          |
-| :-----------    | ----------- | ----------- | ----------- | ----------- | ----------- |
-| Min screen width| 480px       | 768px       | 992px       | 1200px      | 1400px      |
-| Container width | 100%        | 700px       | 900px       | 1000px      | 1200px      |
+| Category         | xs          | sm          | md          | lg          | xl          |
+| :-----------     | ----------- | ----------- | ----------- | ----------- | ----------- |
+| Min screen width | 480px       | 768px       | 992px       | 1200px      | 1400px      |
+| .container width | 100%        | 700px       | 900px       | 1000px      | 1200px      |
 
 A grid can be defined using `.grid`. The direct children of the grid have to be grid elements. These can be defined as `.grid-item-{breakpoint}-{column-width}`. `.grid-item-xs` does not need to be used if any other breakpoint is used already. See the following example:
 
 ```
-<div class="grid">
-    <div class="grid-item-lg-4">
-        This column will take up 1/3 of the grid, except below screen-width: 1200px, then it will take up 100%.
-    </div>
-    <div class="grid-item-sm-4 grid-item-lg-8">
-        This column will take up 2/3 of the grid, except below screen-width: 1200px, then it will take up 1/3. Below 768px it will take up 100%.
+<div class="container">
+    <div class="grid">
+        <div class="grid-item-lg-4">
+            This column will take up 1/3 of the grid, except below screen-width: 1200px, then it will take up 100%.
+        </div>
+        <div class="grid-item-sm-4 grid-item-lg-8">
+            This column will take up 2/3 of the grid, except below screen-width: 1200px, then it will take up 1/3. Below 768px it will take up 100%.
+        </div>
     </div>
 </div>
 ```
